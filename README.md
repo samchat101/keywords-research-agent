@@ -1,4 +1,9 @@
-﻿# CreativesNext Keyword & Editorial Agent
+## Executive Summary
+
+Built for **CreativesNext**, this agent automates weekly B2B topic discovery, keyword clustering, and long-form editorial drafting using a **100% free signal stack** (Google News RSS, Autocomplete, and Trends) and **zero extra WordPress plugins**. By syncing directly with the site's Rank Math XML sitemap, it prevents duplicate content, surfaces internal links across 100+ existing pages, and bridges high-traction industrial market intelligence with core corporate communication services.
+ 
+ 
+ # CreativesNext Keyword & Editorial Agent
 
 A lean, 100% free-stack **Keyword Research & Editorial Agent** built with Python (`uv`) and **OpenCode** (`AGENTS.md`) for [creativesnext.com](https://creativesnext.com).
 
