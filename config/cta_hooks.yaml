@@ -1,0 +1,19 @@
+﻿# Non-salesy CTA hook templates to embed inside Monday Industrial Intelligence pages
+hooks:
+  annual_report:
+    service: "Annual & Sustainability Reports (Print & Digital)"
+    suggested_page_slug: "about-us"
+    snippets:
+      - "As market volatility reshapes investor expectations, clear annual and ESG reporting becomes a strategic asset. At CreativesNext, we help industrial enterprises turn complex trade and operational data into structured, credible stakeholder reports."
+      - "Communicating supply-chain resilience to shareholders starts with clarity. Explore how CreativesNext crafts high-impact Annual Reports and BRSR/ESG disclosures for manufacturing leaders."
+  industrial_film:
+    service: "Industrial & Corporate Films (Video)"
+    suggested_page_slug: "industrial-filmmaking-with-creatives"
+    snippets:
+      - "Global buyers increasingly audit capabilities remotely before signing long-term supply contracts. CreativesNext produces precision industrial films and factory walkthroughs that showcase your plant scale, safety, and engineering standards."
+      - "Numbers explain capacity; visual storytelling builds trust. See how CreativesNext helps heavy engineering and commodity brands communicate operational strength through documentary-grade corporate films."
+  web_content:
+    service: "B2B Web Content & Corporate Communications"
+    suggested_page_slug: "ai-video-production-and-corp-communication"
+    snippets:
+      - "When regional demand shifts, your digital presence should speak directly to new procurement hubs. CreativesNext partners with B2B manufacturers to align website messaging, technical content, and corporate communications with evolving global markets."

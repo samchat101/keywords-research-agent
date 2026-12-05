@@ -1,0 +1,76 @@
+﻿version: 1
+
+geos:
+  IN:
+    label: India
+    trends_geo: IN
+    news_hl: en-IN
+    news_gl: IN
+    news_ceid: IN:en
+  US:
+    label: United States
+    trends_geo: US
+    news_hl: en-US
+    news_gl: US
+    news_ceid: US:en
+  WW:
+    label: Worldwide
+    trends_geo: ""
+    news_hl: en-US
+    news_gl: US
+    news_ceid: US:en
+
+legs:
+  industrial:
+    label: "Monday Slot - Industrial, Trade & Geopolitical Intelligence"
+    publish_day: Monday
+    brief_day: Saturday
+    news_queries:
+      - "copper market outlook demand supply chain"
+      - "global metals export import tariff trade shift"
+      - "Southeast Asia manufacturing demand supply chain"
+      - "India engineering exports industrial manufacturing"
+      - "geopolitical tension commodity trade demand"
+      - "aluminum steel zinc global market outlook"
+    keyword_seeds:
+      - "copper market outlook"
+      - "global copper demand"
+      - "copper price forecast 2027"
+      - "Southeast Asia supply chain"
+      - "India manufacturing exports"
+      - "industrial commodity trends"
+      - "metal export import trends"
+      - "global trade supply chain shift"
+    modifiers:
+      - "2026"
+      - "2027"
+      - "trends"
+      - "outlook"
+      - "India"
+      - "Southeast Asia"
+
+  comms:
+    label: "Thursday Slot - Communication Domain (Video, Print, Web)"
+    publish_day: Thursday
+    brief_day: Tuesday
+    news_queries:
+      - "corporate video production B2B manufacturing"
+      - "ESG sustainability annual report design BRSR"
+      - "industrial brand film documentary marketing"
+      - "corporate communications investor storytelling"
+    keyword_seeds:
+      - "corporate film production"
+      - "industrial video production"
+      - "annual report design"
+      - "ESG sustainability reporting"
+      - "BRSR reporting India"
+      - "factory walkthrough video"
+      - "B2B website content strategy"
+      - "corporate documentary production"
+    modifiers:
+      - "agency"
+      - "services"
+      - "cost"
+      - "for manufacturing"
+      - "best practices"
+      - "trends"
